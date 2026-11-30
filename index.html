@@ -1,187 +1,330 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NG Environnement – Association solidaire</title>
-  <meta name="description" content="NG Environnement (NGE), association loi 1901 : solidarité, environnement, éducation, inclusion numérique et coopération internationale.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NG Environnement — Ensemble</title>
+<meta name="description" content="NG Environnement (Nouvelle Gestion Environnement), association loi 1901 : manger à sa faim, Internet pour Tous et solidarité, en France et en Afrique.">
+<link rel="icon" href="assets/logos/NGE_icone_reseaux.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f6faf7}
+a{color:#007a43}a:hover{color:#0b2b22}
+.ph{background:repeating-linear-gradient(135deg,#ddf5e9 0 14px,#e8f8ef 14px 28px);border:1.5px dashed #9fc4b2;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;color:#3e5c51;font:500 13px/18px Inter,sans-serif;padding:16px;box-sizing:border-box}
+.phn{background:repeating-linear-gradient(135deg,#12392d 0 14px,#0f3227 14px 28px);border-color:#2f5a4b;color:#a9c7bb}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:12px;font:600 16px/1 Poppins,sans-serif;text-decoration:none;box-sizing:border-box}
+.btn:focus-visible,button:focus-visible{outline:3px solid #18e0c8;outline-offset:2px}
+.c-item:hover{border-color:#18e0c8 !important}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>html{scroll-behavior:smooth}*{box-sizing:border-box}img{max-width:100%}</style>
 </head>
 <body>
+<div style="font-family: Inter, 'Segoe UI', system-ui, sans-serif; color: #0b2b22; background: #f6faf7; min-width: 0">
 
-  <header class="site-header">
-    <div class="container nav">
-      <a href="#accueil" class="logo"><span class="logo-mark">NGE</span> NG Environnement</a>
-      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-      <nav class="menu">
-        <a href="#apropos">L'association</a>
-        <a href="#axes">Nos axes</a>
-        <a href="#actions">Actions</a>
-        <a href="#territoires">Territoires</a>
-        <a href="#soutenir">Nous soutenir</a>
-        <a href="#contact" class="btn btn-small">Contact</a>
-      </nav>
-    </div>
-  </header>
+<!-- EN-TÊTE -->
+<header style="background: #ffffff; border-bottom: 1px solid #cfddd6; position: relative">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px max(4vw, 16px); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
+<a href="#accueil" aria-label="NG Environnement, accueil" style="display: flex"><img src="assets/logos/NGE_logo_horizontal_couleur.png" alt="NG Environnement" style="height: 48px; width: auto"></a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 4px 24px; flex: 1 1 360px; font: 500 15px/1 Poppins, sans-serif">
+<a href="#axes" style="color: #0b2b22; text-decoration: none; padding: 12px 0">Nos actions</a>
+<a href="#campagne" style="color: #0b2b22; text-decoration: none; padding: 12px 0">Campagne 2026</a>
+<a href="#lame" style="color: #0b2b22; text-decoration: none; padding: 12px 0">LAME</a>
+<a href="#equipe" style="color: #0b2b22; text-decoration: none; padding: 12px 0">L'équipe</a>
+<a href="#articles" style="color: #0b2b22; text-decoration: none; padding: 12px 0">Actualités</a>
+<a href="#contact" style="color: #0b2b22; text-decoration: none; padding: 12px 0">Contact</a>
+</nav>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a class="btn" href="#agir" style="border: 1.5px solid #0b2b22; color: #0b2b22">Devenir bénévole</a>
+<a class="btn" href="https://donate.stripe.com/28E28qdr109zbiwgZ53gk00" style="background: #ffa800; color: #0b2b22">Faire un don</a>
+</div>
+</div>
+</header>
 
-  <main>
-    <section id="accueil" class="hero">
-      <div class="container">
-        <p class="eyebrow">Association loi 1901 · Champigny-sur-Marne</p>
-        <h1>Agir ensemble pour une société plus solidaire, plus verte et plus connectée</h1>
-        <p class="lead">NG Environnement relie solidarité locale, éducation, inclusion numérique et coopération internationale, en France et en Afrique.</p>
-        <div class="hero-actions">
-          <a href="#soutenir" class="btn">Nous rejoindre</a>
-          <a href="#axes" class="btn btn-ghost">Découvrir nos axes</a>
-        </div>
-      </div>
-    </section>
+<!-- HÉRO -->
+<section id="accueil" style="background: #0b2b22; color: #f4faf6">
+<div style="max-width: 1240px; margin: 0 auto; padding: clamp(40px, 6vw, 88px) max(4vw, 16px) 48px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font: 500 13px/18px Poppins, sans-serif; letter-spacing: 0.18em; color: #a9c7bb">NOUVELLE GESTION ENVIRONNEMENT · DEPUIS 2017</p>
+<h1 style="margin: 0; font: 700 clamp(36px, 5vw, 56px)/1.05 Poppins, sans-serif; letter-spacing: -0.02em; text-wrap: balance">D'un simple geste, l'humain se relève et la nature reprend vie.</h1>
+<p style="margin: 0; font-size: 18px; line-height: 28px; color: #d4e6dd; max-width: 560px">Nous agissons ensemble contre la faim, pour l'accès au numérique et pour la solidarité, en France et en Afrique. Une association loi 1901, portée par des bénévoles.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://donate.stripe.com/28E28qdr109zbiwgZ53gk00" style="background: #ffa800; color: #0b2b22">Faire un don</a>
+<a class="btn" href="#axes" style="border: 1.5px solid #f4faf6; color: #f4faf6">Découvrir nos actions</a>
+</div>
+</div>
+<div class="ph phn" style="flex: 1 1 420px; min-height: 440px; border-radius: 24px">Photo principale : bénévoles sur le terrain (format 4:5, 1200 × 1500 px)</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px) 56px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #24493c; border: 1px solid #24493c; border-radius: 12px; overflow: hidden">
+<div style="background: #0b2b22; padding: 24px"><div style="font: 700 40px/1 Poppins, sans-serif; color: #c8f53a">10 000+</div><div style="margin-top: 8px; color: #a9c7bb">personnes dans notre communauté, en Afrique et en Europe</div></div>
+<div style="background: #0b2b22; padding: 24px"><div style="font: 700 40px/1 Poppins, sans-serif; color: #f4faf6">100+</div><div style="margin-top: 8px; color: #a9c7bb">partenaires solidaires dans le monde</div></div>
+<div style="background: #0b2b22; padding: 24px"><div style="font: 700 40px/1 Poppins, sans-serif; color: #f4faf6">80 ha</div><div style="margin-top: 8px; color: #a9c7bb">de terres mises à disposition pour nos projets agricoles</div></div>
+<div style="background: #0b2b22; padding: 24px"><div style="font: 700 40px/1 Poppins, sans-serif; color: #f4faf6">650+</div><div style="margin-top: 8px; color: #a9c7bb">personnes aidées en maraude depuis 2024</div></div>
+</div>
+</div>
+</section>
 
-    <section id="apropos" class="section">
-      <div class="container two-col">
-        <div>
-          <h2>L'association</h2>
-          <p>NG Environnement (NGE) est une association loi 1901 née à Champigny-sur-Marne. Elle porte des projets concrets au service des habitants, des jeunes et des familles, ici et à l'international.</p>
-          <p>Notre approche : structurer, trouver des partenaires, réaliser des projets et mesurer leurs résultats, avec des outils adaptés à nos moyens.</p>
-        </div>
-        <ul class="values">
-          <li><strong>Solidarité</strong> — personne ne doit rester sur le bord du chemin.</li>
-          <li><strong>Environnement</strong> — agir localement pour la planète.</li>
-          <li><strong>Éducation</strong> — transmettre les savoirs et les compétences.</li>
-          <li><strong>Inclusion numérique</strong> — le numérique accessible à toutes et tous.</li>
-          <li><strong>Coopération internationale</strong> — construire des ponts entre la France et l'Afrique.</li>
-        </ul>
-      </div>
-    </section>
+<!-- TROIS AXES -->
+<section id="axes" style="padding: clamp(48px, 6vw, 96px) max(4vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: end">
+<h2 style="margin: 0; flex: 1 1 420px; font: 700 clamp(30px, 3.4vw, 40px)/1.1 Poppins, sans-serif; text-wrap: balance">Trois feuilles, trois combats. Une seule devise : ensemble.</h2>
+<p style="margin: 0; flex: 1 1 380px; color: #3e5c51; font-size: 17px; line-height: 27px">Chaque feuille de notre logo porte un axe. Nos projets mêlent aide d'urgence et solutions durables, avec les habitants et les acteurs locaux.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
 
-    <section id="axes" class="section section-alt">
-      <div class="container">
-        <h2>Nos trois axes</h2>
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon">🍲</div>
-            <h3>Manger à sa faim</h3>
-            <p>Lutter contre la précarité alimentaire par la collecte, la distribution et des actions de sensibilisation.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">💻</div>
-            <h3>Internet pour Tous</h3>
-            <p>Formations, ateliers et accompagnement pour réduire la fracture numérique, de la prise en main aux outils innovants.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon">🤝</div>
-            <h3>Solidarité</h3>
-            <p>Entraide, accompagnement des familles et projets de coopération avec nos partenaires en France et à l'international.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<article style="background: #ffffff; border: 1px solid #cfddd6; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 10px; background: linear-gradient(90deg, #00a65a, #00d9a3)"></div>
+<div class="ph" style="margin: 16px 16px 0; height: 200px">Photo : jardin agricole de Divo</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<span style="align-self: flex-start; background: #00a65a; color: #0b2b22; border-radius: 999px; padding: 6px 12px; font: 600 13px/1 Poppins, sans-serif">Manger à sa faim</span>
+<h3 style="margin: 0; font: 600 22px/30px Poppins, sans-serif">Nourrir aujourd'hui, cultiver pour demain</h3>
+<p style="margin: 0; color: #3e5c51">Colis pour les familles, formation à l'agriculture durable et premier jardin agricole solidaire à Divo, en Côte d'Ivoire. Notre cap : l'Objectif 2 de l'ONU, Faim Zéro.</p>
+<a href="https://www.ngenvironnement.org/foodprogram/" style="margin-top: auto; font-weight: 600">J'offre un repas →</a>
+</div>
+</article>
 
-    <section id="actions" class="section">
-      <div class="container">
-        <h2>Nos actions</h2>
-        <div class="actions-grid">
-          <div class="action">
-            <h3>Ateliers numériques</h3>
-            <p>Initiation, démarches en ligne, outils libres, intelligence artificielle et automatisation.</p>
-          </div>
-          <div class="action">
-            <h3>Projets locaux</h3>
-            <p>Activités, formations et création avec les acteurs du territoire.</p>
-          </div>
-          <div class="action">
-            <h3>Coopération internationale</h3>
-            <p>Projets éducatifs et numériques avec des partenaires en Afrique de l'Ouest et centrale.</p>
-          </div>
-          <div class="action">
-            <h3>Innovation sociale</h3>
-            <p>Open source, traçabilité et technologies au service de l'impact social.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<article style="background: #ffffff; border: 1px solid #cfddd6; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 10px; background: linear-gradient(90deg, #4fbf1a, #c8f53a)"></div>
+<div class="ph" style="margin: 16px 16px 0; height: 200px">Photo : atelier numérique</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<span style="align-self: flex-start; background: #4fbf1a; color: #0b2b22; border-radius: 999px; padding: 6px 12px; font: 600 13px/1 Poppins, sans-serif">Internet pour Tous</span>
+<h3 style="margin: 0; font: 600 22px/30px Poppins, sans-serif">Le numérique comme levier d'égalité</h3>
+<p style="margin: 0; color: #3e5c51">Ateliers d'initiation, dons d'ordinateurs neufs ou recyclés, accompagnement des petits commerçants vers le numérique et l'emploi.</p>
+<a href="https://www.ngenvironnement.org/internetpourtous/" style="margin-top: auto; font-weight: 600">Soutenir le projet →</a>
+</div>
+</article>
 
-    <section id="territoires" class="section section-alt">
-      <div class="container">
-        <h2>Nos territoires</h2>
-        <div class="territories">
-          <div class="territory">
-            <h3>🇫🇷 France</h3>
-            <p>Champigny-sur-Marne, Fontenay-sous-Bois et le Val-de-Marne.</p>
-          </div>
-          <div class="territory">
-            <h3>🇨🇮 Côte d'Ivoire</h3>
-            <p>Éducation et compétences numériques.</p>
-          </div>
-          <div class="territory">
-            <h3>🇨🇫 Centrafrique</h3>
-            <p>Environnement, éducation et développement local.</p>
-          </div>
-          <div class="territory">
-            <h3>🇧🇯 Bénin</h3>
-            <p>Formation et innovation avec les communautés locales.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<article style="background: #ffffff; border: 1px solid #cfddd6; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 10px; background: linear-gradient(90deg, #ffa800, #ffe81a)"></div>
+<div class="ph" style="margin: 16px 16px 0; height: 200px">Photo : maraude solidaire</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<span style="align-self: flex-start; background: #ffa800; color: #0b2b22; border-radius: 999px; padding: 6px 12px; font: 600 13px/1 Poppins, sans-serif">Solidarité</span>
+<h3 style="margin: 0; font: 600 22px/30px Poppins, sans-serif">Un hiver solidaire, en été un verre</h3>
+<p style="margin: 0; color: #3e5c51">Maraudes auprès des personnes sans-abri, lutte contre l'isolement des aînés pendant l'été, journées solidarité à vélo ou en roller.</p>
+<a href="https://www.ngenvironnement.org/solidarite-internationale/" style="margin-top: auto; font-weight: 600">Rejoindre une maraude →</a>
+</div>
+</article>
 
-    <section id="soutenir" class="section">
-      <div class="container">
-        <h2>Nous soutenir</h2>
-        <div class="cards">
-          <article class="card card-cta">
-            <h3>Adhérer</h3>
-            <p>Devenez membre et participez à la vie de l'association.</p>
-            <a href="#contact" class="btn">Adhérer</a>
-          </article>
-          <article class="card card-cta">
-            <h3>Faire un don</h3>
-            <p>Chaque don aide à financer nos actions sur le terrain.</p>
-            <a href="#contact" class="btn">Donner</a>
-          </article>
-          <article class="card card-cta">
-            <h3>Devenir bénévole ou partenaire</h3>
-            <p>Collectivités, entreprises, associations : construisons ensemble.</p>
-            <a href="#contact" class="btn">Nous contacter</a>
-          </article>
-        </div>
-      </div>
-    </section>
+</div>
+</div>
+</section>
 
-    <section id="contact" class="section section-dark">
-      <div class="container two-col">
-        <div>
-          <h2>Contact</h2>
-          <p>Une question, une idée de projet, une envie de vous engager ? Écrivez-nous.</p>
-          <p class="contact-line">📍 Champigny-sur-Marne, France</p>
-          <p class="contact-line">✉️ <a href="mailto:contact@exemple.org">contact@exemple.org</a> <em>(à remplacer)</em></p>
-        </div>
-        <form class="contact-form" action="mailto:contact@exemple.org" method="post" enctype="text/plain">
-          <label>Nom<input type="text" name="nom" required></label>
-          <label>E-mail<input type="email" name="email" required></label>
-          <label>Message<textarea name="message" rows="4" required></textarea></label>
-          <button type="submit" class="btn">Envoyer</button>
-        </form>
-      </div>
-    </section>
-  </main>
+<!-- CAMPAGNE 2026 -->
+<section id="campagne" style="background: #ddf5e9; padding: clamp(48px, 6vw, 96px) max(4vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font: 500 13px/18px Poppins, sans-serif; letter-spacing: 0.18em; color: #007a43">CAMPAGNE 2026</p>
+<h2 style="margin: 0; font: 700 clamp(30px, 3.4vw, 40px)/1.1 Poppins, sans-serif; text-wrap: balance">Un don, plusieurs villes : de la vision au terrain.</h2>
+<p style="margin: 0; color: #3e5c51; font-size: 17px; line-height: 27px">2026 marque une étape décisive : matérialiser nos projets et transformer les intentions en actions concrètes.</p>
+<div style="background: #ffffff; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-weight: 600"><span>Objectif de la campagne</span><span style="white-space: nowrap">2 000 €</span></div>
+<div style="height: 12px; background: #cfddd6; border-radius: 999px; overflow: hidden"><div style="width: 4%; height: 100%; background: #00a65a"></div></div>
+<p style="margin: 0; font: 500 13px/18px Inter, sans-serif; color: #3e5c51">Jauge à relier au montant réel collecté.</p>
+<a class="btn" href="https://www.ngenvironnement.org/campagne2026/" style="background: #ffa800; color: #0b2b22">Soutenir la campagne</a>
+</div>
+</div>
+<div style="flex: 2 1 560px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="background: #ffffff; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 170px">Photo : orphelinat Emmanuel, Gagnoa</div>
+<span style="font: 600 13px/18px Poppins, sans-serif; color: #007a43">Côte d'Ivoire</span>
+<h3 style="margin: 0; font: 600 20px/28px Poppins, sans-serif">Soutenir l'orphelinat Emmanuel de Gagnoa</h3>
+<p style="margin: 0; color: #3e5c51">Aide alimentaire et matérielle, activités éducatives et ludiques, outils numériques pour suivre chaque action en toute transparence.</p>
+</div>
+<div style="background: #ffffff; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 170px">Photo : jeunes de Bangui</div>
+<span style="font: 600 13px/18px Poppins, sans-serif; color: #007a43">République centrafricaine</span>
+<h3 style="margin: 0; font: 600 20px/28px Poppins, sans-serif">Ouvrir un espace d'éducation et de jeu</h3>
+<p style="margin: 0; color: #3e5c51">Un lieu ouvert à tous : ateliers numériques, activités éducatives et ludiques, échanges entre générations.</p>
+</div>
+<div style="grid-column: 1 / -1; background: #0b2b22; color: #f4faf6; border-radius: 24px; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center">
+<h3 style="margin: 0; font: 600 18px/26px Poppins, sans-serif; flex: 1 1 240px">Renforcer notre capacité d'action</h3>
+<p style="margin: 0; color: #a9c7bb; flex: 2 1 320px">Une part de la campagne finance le fonctionnement de l'association, pour que nos projets durent.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> NG Environnement – Association loi 1901</p>
-      <p><a href="#accueil">Retour en haut ↑</a></p>
-    </div>
-  </footer>
+<!-- LAME -->
+<section id="lame" style="padding: clamp(48px, 6vw, 96px) max(4vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; gap: 48px; align-items: center">
+<div class="ph" style="flex: 1 1 420px; min-height: 420px; border-radius: 24px">Visuel : projection de la Maison de l'Environnement (rendu 3D ou plan du site)</div>
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font: 500 13px/18px Poppins, sans-serif; letter-spacing: 0.18em; color: #007a43">LAME · LA MAISON DE L'ENVIRONNEMENT</p>
+<h2 style="margin: 0; font: 700 clamp(30px, 3.4vw, 40px)/1.1 Poppins, sans-serif; text-wrap: balance">Construisons un lieu digne pour la jeunesse.</h2>
+<p style="margin: 0; color: #3e5c51; font-size: 17px; line-height: 27px">Un centre de ressources, de formation et d'action en Côte d'Ivoire, construit en matériaux locaux et alimenté au solaire. Sept volets pour un avenir durable :</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="border: 1.5px solid #00a65a; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Agriculture</span>
+<span style="border: 1.5px solid #00a65a; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Artisanat</span>
+<span style="border: 1.5px solid #4fbf1a; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Numérique</span>
+<span style="border: 1.5px solid #4fbf1a; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Éducation</span>
+<span style="border: 1.5px solid #ffa800; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Art</span>
+<span style="border: 1.5px solid #ffa800; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Bien-être</span>
+<span style="border: 1.5px solid #0b2b22; border-radius: 999px; padding: 8px 14px; font: 500 14px/1 Poppins, sans-serif">Environnement</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; border-top: 1px solid #cfddd6; padding-top: 20px">
+<div style="flex: 1 1 200px"><div style="font: 700 32px/1 Poppins, sans-serif">44 175 €</div><div style="color: #3e5c51; margin-top: 6px">budget estimé pour lancer le lieu</div></div>
+<a class="btn" href="https://www.ngenvironnement.org/soutenez-lame/" style="background: #00a65a; color: #0b2b22">Soutenir LAME</a>
+</div>
+</div>
+</div>
+</section>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const toggle = document.querySelector('.menu-toggle');
-    const menu = document.querySelector('.menu');
-    toggle.addEventListener('click', () => {
-      const open = menu.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-    });
-    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
-  </script>
+<!-- ÉQUIPE : GLOBE -->
+<section id="equipe" style="background: #0b2b22; color: #f4faf6; padding: clamp(48px, 6vw, 96px) max(4vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: end">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font: 500 13px/18px Poppins, sans-serif; letter-spacing: 0.18em; color: #a9c7bb">L'ÉQUIPE</p>
+<h2 style="margin: 0; font: 700 clamp(30px, 3.4vw, 40px)/1.1 Poppins, sans-serif; text-wrap: balance">Une équipe, huit pays, un même élan.</h2>
+</div>
+<p style="margin: 0; flex: 1 1 360px; color: #a9c7bb; font-size: 17px; line-height: 27px">Faites tourner le globe ou choisissez un pays pour découvrir nos membres et ce qu'ils y font.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 460px; position: relative; aspect-ratio: 1 / 1; max-width: 620px; margin: 0 auto; width: 100%">
+<canvas id="globe" role="img" aria-label="Globe interactif montrant les pays où NG Environnement a des membres" style="position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none"></canvas>
+</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
+<div role="list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px">
+<button class="c-item" type="button" data-id="fr" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>France</button>
+<button class="c-item" type="button" data-id="ci" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Côte d'Ivoire</button>
+<button class="c-item" type="button" data-id="cf" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Centrafrique</button>
+<button class="c-item" type="button" data-id="bj" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Bénin</button>
+<button class="c-item" type="button" data-id="cm" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Cameroun</button>
+<button class="c-item" type="button" data-id="cg" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Congo</button>
+<button class="c-item" type="button" data-id="dz" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Algérie</button>
+<button class="c-item" type="button" data-id="it" style="min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #24493c; background: transparent; color: #f4faf6; font: 500 15px/1.2 Poppins, sans-serif; text-align: left; cursor: pointer"><span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #c8f53a; flex: none"></span>Italie</button>
+
+</div>
+<div style="background: #12392d; border: 1px solid #24493c; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline">
+<h3 style="margin: 0; font: 700 26px/1.1 Poppins, sans-serif"><span id="sel-name"></span></h3>
+<span style="background: #0b2b22; border: 1px solid #00d9a3; color: #f4faf6; border-radius: 999px; padding: 6px 12px; font: 500 13px/1 Poppins, sans-serif"><span id="sel-tag"></span></span>
+</div>
+<p style="margin: 0; color: #d4e6dd"><span id="sel-txt"></span></p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px"><div class="ph phn" style="aspect-ratio: 1 / 1; border-radius: 50%; padding: 8px; font-size: 12px">Photo</div><div style="font: 500 13px/18px Inter, sans-serif; color: #a9c7bb; text-align: center">[Nom, rôle]</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div class="ph phn" style="aspect-ratio: 1 / 1; border-radius: 50%; padding: 8px; font-size: 12px">Photo</div><div style="font: 500 13px/18px Inter, sans-serif; color: #a9c7bb; text-align: center">[Nom, rôle]</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div class="ph phn" style="aspect-ratio: 1 / 1; border-radius: 50%; padding: 8px; font-size: 12px">Photo</div><div style="font: 500 13px/18px Inter, sans-serif; color: #a9c7bb; text-align: center">[Nom, rôle]</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- AUTRES INITIATIVES -->
+<section style="padding: clamp(48px, 6vw, 96px) max(4vw, 16px) 0">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font: 700 clamp(28px, 3vw, 36px)/1.1 Poppins, sans-serif">Nos autres initiatives</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<a href="https://www.ngenvironnement.org/ng-music/" style="text-decoration: none; color: #0b2b22; background: #ffffff; border: 1px solid #cfddd6; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><strong style="font: 600 19px/26px Poppins, sans-serif">NG Music</strong><span style="color: #3e5c51">Un label associatif qui révèle les talents musicaux des quartiers défavorisés, avec DMC Technologies.</span></a>
+<a href="https://www.ngenvironnement.org/ng-networks/" style="text-decoration: none; color: #0b2b22; background: #ffffff; border: 1px solid #cfddd6; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><strong style="font: 600 19px/26px Poppins, sans-serif">NG Networks</strong><span style="color: #3e5c51">Notre réseau de partenaires associatifs, institutionnels et privés qui partagent nos valeurs.</span></a>
+<a href="https://www.ngenvironnement.org/boutique/" style="text-decoration: none; color: #0b2b22; background: #ffffff; border: 1px solid #cfddd6; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><strong style="font: 600 19px/26px Poppins, sans-serif">La boutique solidaire</strong><span style="color: #3e5c51">Des produits issus de nos projets ; chaque achat finance l'éducation agricole. Bientôt en ligne.</span></a>
+<a href="https://www.ngenvironnement.org/ng-events/" style="text-decoration: none; color: #0b2b22; background: #ffffff; border: 1px solid #cfddd6; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><strong style="font: 600 19px/26px Poppins, sans-serif">NG Events</strong><span style="color: #3e5c51">Événements sportifs et culturels qui rassemblent les habitants autour de la solidarité.</span></a>
+</div>
+</div>
+</section>
+
+<!-- ARTICLES -->
+<section id="articles" style="padding: clamp(48px, 6vw, 96px) max(4vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: end">
+<h2 style="margin: 0; font: 700 clamp(28px, 3vw, 36px)/1.1 Poppins, sans-serif">Actualités du terrain</h2>
+<a href="https://www.ngenvironnement.org/nos-articles/" style="font-weight: 600">Tous nos articles (45+) →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<a href="https://www.ngenvironnement.org/evolution/" style="text-decoration: none; color: #0b2b22; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 180px">Photo de l'article</div>
+<span style="font: 500 13px/18px Inter, sans-serif; color: #3e5c51">1 août 2026</span>
+<strong style="font: 600 18px/26px Poppins, sans-serif">NG Environnement renforce ses services aux bénévoles</strong>
+</a>
+<a href="https://www.ngenvironnement.org/pagawy/" style="text-decoration: none; color: #0b2b22; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 180px">Photo de l'article</div>
+<span style="font: 500 13px/18px Inter, sans-serif; color: #3e5c51">30 juillet 2026</span>
+<strong style="font: 600 18px/26px Poppins, sans-serif">La Rampe et Pagawy Association : un nouvel élan pour nos projets</strong>
+</a>
+<a href="https://www.ngenvironnement.org/ngexmcfxambarca/" style="text-decoration: none; color: #0b2b22; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 180px">Photo de l'article</div>
+<span style="font: 500 13px/18px Inter, sans-serif; color: #3e5c51">20 juillet 2026</span>
+<strong style="font: 600 18px/26px Poppins, sans-serif">Nos ambitions pour la Centrafrique présentées à l'Ambassade de la RCA à Paris</strong>
+</a>
+<a href="https://www.ngenvironnement.org/larampe/" style="text-decoration: none; color: #0b2b22; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 180px">Photo de l'article</div>
+<span style="font: 500 13px/18px Inter, sans-serif; color: #3e5c51">15 juillet 2026</span>
+<strong style="font: 600 18px/26px Poppins, sans-serif">Bientôt un bureau à Val de Fontenay</strong>
+</a>
+<a href="https://www.ngenvironnement.org/vincent-ng/" style="text-decoration: none; color: #0b2b22; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 180px">Photo de l'article</div>
+<span style="font: 500 13px/18px Inter, sans-serif; color: #3e5c51">11 juin 2026</span>
+<strong style="font: 600 18px/26px Poppins, sans-serif">Vincent, notre relais au cœur des communautés agricoles de Divo</strong>
+</a>
+<a href="https://www.ngenvironnement.org/le-jardin-agricole/" style="text-decoration: none; color: #0b2b22; display: flex; flex-direction: column; gap: 12px">
+<div class="ph" style="height: 180px">Photo de l'article</div>
+<span style="font: 500 13px/18px Inter, sans-serif; color: #3e5c51">3 juin 2026</span>
+<strong style="font: 600 18px/26px Poppins, sans-serif">Divo : naissance d'un programme agricole solidaire</strong>
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- AGIR -->
+<section id="agir" style="background: #ddf5e9; padding: clamp(48px, 6vw, 96px) max(4vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<h2 style="margin: 0; font: 700 clamp(30px, 3.4vw, 40px)/1.1 Poppins, sans-serif">Agir maintenant. Ensemble, redonnons le sourire.</h2>
+<p style="margin: 0; color: #3e5c51; font-size: 17px; line-height: 27px">Chaque don, chaque heure donnée, chaque partenariat est une graine que nous semons ensemble.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #ffffff; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font: 600 20px/28px Poppins, sans-serif">Faire un don</h3><p style="margin: 0; color: #3e5c51; flex: 1">Un geste ponctuel, sécurisé par carte bancaire.</p><a class="btn" href="https://donate.stripe.com/28E28qdr109zbiwgZ53gk00" style="background: #ffa800; color: #0b2b22">Je donne</a></div>
+<div style="background: #ffffff; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font: 600 20px/28px Poppins, sans-serif">Don régulier</h3><p style="margin: 0; color: #3e5c51; flex: 1">Un petit geste chaque mois pour planifier nos actions dans la durée.</p><a class="btn" href="https://www.ngenvironnement.org/donregulier/" style="border: 1.5px solid #0b2b22; color: #0b2b22">Donner chaque mois</a></div>
+<div style="background: #ffffff; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font: 600 20px/28px Poppins, sans-serif">Devenir bénévole</h3><p style="margin: 0; color: #3e5c51; flex: 1">Terrain, animation, logistique ou missions à distance : votre temps compte.</p><a class="btn" href="https://www.ngenvironnement.org/devenir-benevole/" style="border: 1.5px solid #0b2b22; color: #0b2b22">Je m'engage</a></div>
+<div style="background: #ffffff; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font: 600 20px/28px Poppins, sans-serif">Mécénat et sponsoring</h3><p style="margin: 0; color: #3e5c51; flex: 1">Entreprises et institutions : soutenez nos projets financièrement ou en matériel.</p><a class="btn" href="#contact" style="border: 1.5px solid #0b2b22; color: #0b2b22">Nous contacter</a></div>
+</div>
+</div>
+</section>
+
+<!-- PIED DE PAGE -->
+<footer id="contact" style="background: #0b2b22; color: #f4faf6; padding: 56px max(4vw, 16px) 32px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
+<img src="assets/logos/NGE_logo_horizontal_fond_nuit.png" alt="NG Environnement" style="height: 56px; width: auto; align-self: flex-start">
+<p style="margin: 0; color: #a9c7bb; max-width: 340px">Association loi 1901 fondée en 2017. Antennes en France, en Côte d'Ivoire et en Centrafrique.</p>
+</div>
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px">
+<strong style="font: 600 16px/24px Poppins, sans-serif">Contact</strong>
+<a href="mailto:contact@ngenvironnement.org" style="color: #f4faf6">contact@ngenvironnement.org</a>
+<span style="color: #a9c7bb">+33 7 54 02 05 50</span>
+<span style="color: #a9c7bb">Champigny-sur-Marne · La Rampe, Val de Fontenay</span>
+</div>
+<div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 8px">
+<strong style="font: 600 16px/24px Poppins, sans-serif">Suivez-nous</strong>
+<a href="https://www.instagram.com/ng_environnement/" style="color: #f4faf6">Instagram</a>
+<a href="https://www.facebook.com/ngeenvironnement" style="color: #f4faf6">Facebook</a>
+<a href="https://x.com/EnvironnementNg" style="color: #f4faf6">X</a>
+<a href="https://medium.com/@ngenvironnement/lists" style="color: #f4faf6">Medium</a>
+</div>
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px">
+<strong style="font: 600 16px/24px Poppins, sans-serif">L'association</strong>
+<a href="https://www.ngenvironnement.org/charte-de-transparence-et-dethique/" style="color: #f4faf6">Charte de transparence</a>
+<a href="https://www.ngenvironnement.org/charte-dengagement/" style="color: #f4faf6">Charte d'engagement</a>
+<a href="https://www.ngenvironnement.org/reglement-interieur/" style="color: #f4faf6">Règlement intérieur</a>
+<a href="https://www.ngenvironnement.org/droit-a-limage/" style="color: #f4faf6">Droit à l'image</a>
+</div>
+</div>
+<div style="border-top: 1px solid #24493c; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 24px; font: 500 13px/18px Inter, sans-serif; color: #a9c7bb">
+<span>© 2027 NG Environnement · Site réalisé par DM Consulting</span>
+<a href="https://www.ngenvironnement.org/politique-de-confidentialite/" style="color: #a9c7bb">Politique de confidentialité</a>
+<a href="https://www.ngenvironnement.org/cgu" style="color: #a9c7bb">CGU</a>
+</div>
+</div>
+</footer>
+</div>
+<script src="assets/js/globe-data.js"></script>
+<script src="assets/js/globe.js"></script>
 </body>
 </html>
